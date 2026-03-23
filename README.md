@@ -6,7 +6,7 @@
 
 ## Взаимодействие
 
-Читать/писать можно через UART, подключившись к пинам TX1 и RX1. Для работы с чипом подходит утилита [`ltchiptool`](https://github.com/libretiny-eu/ltchiptool)
+Читать/писать flash-память можно через UART, подключившись к пинам TX1 и RX1. Для работы с чипом подходит утилита [`ltchiptool`](https://github.com/libretiny-eu/ltchiptool)
 
 Чтение:
 
